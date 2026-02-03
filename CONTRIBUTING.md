@@ -34,9 +34,15 @@ npm run watch
 ## Development Workflow
 
 ### Branching & Commits
-- Create feature branches from `master` (e.g., `feat/status-view-enhancements`).
-- Use Conventional Commits style when possible:
+- The default branch is `main`.
+- Use one of the following branch prefixes for all work:
+  - `feature/` (new functionality)
+  - `bugfix/` (non-urgent fixes)
+  - `hotfix/` (urgent production fixes)
+- All changes must be merged via Pull Request.
+- Commit convention uses a semantic pattern (Conventional Commits):
   - `feat:`, `fix:`, `chore:`, `docs:`, `refactor:`, `test:`, etc.
+  - Example: `feat: add status refresh command`
 
 ### Code Style & Quality
 - TypeScript strict mode is enabled; keep types explicit where helpful.
