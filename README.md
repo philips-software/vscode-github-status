@@ -122,4 +122,4 @@ MIT — see [LICENSE](LICENSE).
 
 ## Contributing
 
-See [CONTRIBUTE.md](CONTRIBUTE.md) for guidelines.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
